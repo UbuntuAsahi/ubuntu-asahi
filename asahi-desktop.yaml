@@ -33,6 +33,9 @@ customization:
   pocket: updates
   extra-snaps:
     - name: snapd
+    - name: core26
+    - name: gnome-core26
+    - name: mesa-2604
   extra-packages:
     - name: ubuntu-asahi
     - name: language-pack-de-base
